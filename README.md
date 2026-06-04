@@ -1,21 +1,21 @@
-# SvenITGuy Website
+# SvenITGuy Infrastructure (Terraform)
 
-This is my personal IT portfolio website.
+This repository contains Infrastructure as Code (IaC) for my Azure environment.
 
 ## 🚀 Purpose
-This project is part of my journey into:
-- Azure Cloud
-- DevOps
-- Infrastructure as Code (Terraform)
-- CI/CD automation
+Provision and manage cloud resources using Terraform.
 
-## 🧱 Stack
-- HTML / CSS
-- Azure Static Web Apps
-- GitHub for version control
+## 🧱 Infrastructure includes
+- Azure Resource Group
+- Azure Static Web App
+- (future) Azure Functions
+- (future) DNS configuration
 
-## 🔄 Deployment
-This project will be deployed automatically using Azure Static Web Apps CI/CD pipeline.
+## ⚙️ Technologies
+- Terraform
+- Microsoft Azure
+- Infrastructure as Code (IaC)
 
-## 👤 About me
-I am building my career in cloud and DevOps engineering, focusing on automation, Azure infrastructure, and modern IT practices.
+## 🔐 Notes
+This repository does NOT contain application code.
+It only defines cloud infrastructure.
